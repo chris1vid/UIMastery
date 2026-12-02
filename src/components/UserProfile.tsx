@@ -3,10 +3,13 @@ import React from 'react'
 
 const UserProfile = () => {
   return (
-    <Image
+    <View style={{ position: 'absolute', top: 30, right: 30, justifyContent: 'center', alignItems: 'center' }}>
+    <Image 
     source={{uri: "https://images.pexels.com/photos/37605828/pexels-photo-37605828.jpeg"}}
     style={styles.avatar}
     />
+    <Text>My Profile</Text>
+    </View>
   )
 }
 

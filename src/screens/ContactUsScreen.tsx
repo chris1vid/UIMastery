@@ -1,10 +1,11 @@
 import { StyleSheet, Text, View } from 'react-native'
 import React from 'react'
+import UserProfile from '../components/UserProfile'
 
 const ContactUsScreen = () => {
   return (
-    <View>
-      <Text>ContactUsScreen</Text>
+    <View style={{marginTop: 50}}>
+      <UserProfile/>
     </View>
   )
 }
