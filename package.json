@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+    "@entypo-icons/core": "^1.0.1",
+    "@entypo-icons/react": "^1.0.4",
+    "@entypo-icons/utils": "^1.0.3",
+    "@expo/vector-icons": "^15.0.2",
     "expo": "~58.1.1",
     "expo-status-bar": "~58.0.5",
     "react": "19.3.0",
