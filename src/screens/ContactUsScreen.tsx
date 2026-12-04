@@ -18,6 +18,8 @@ const ContactUsScreen = () => {
         <SocialRow/>
         <SocialRow/>
         <SocialRow/>
+        <SocialRow/>
+        <SocialRow/>
       </View>
       </View>
       //<View style={{styles.line}}/>
@@ -29,11 +31,14 @@ export default ContactUsScreen
 const styles = StyleSheet.create({
 
   socialContainer:{
+    flex:'1',
     backgroundColor:"#f5f5fa",
-    borderRadius:'14'
+    borderRadius:'14',
+    paddingHorizontal: '18',
+    paddingVertical: '20'
   },
   socialTitle:{
-    //fontSize: '46',
+    fontSize: 46,
     fontWeight: 'bold'
   },
   line: {
