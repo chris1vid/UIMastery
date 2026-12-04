@@ -20,7 +20,7 @@ const styles = StyleSheet.create({
     avatar:{
         height:32,
         width:32,
-        borderRadius: 16,
+        borderRadius: 16
 
     }
 })

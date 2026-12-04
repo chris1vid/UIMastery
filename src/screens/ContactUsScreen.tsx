@@ -3,6 +3,7 @@ import React from 'react'
 import UserProfile from '../components/UserProfile'
 import BackButton from '../components/BackButton'
 import SocialRow from '../components/SocialRow'
+import FontAwesome from '@expo/vector-icons/FontAwesome';
 
 const ContactUsScreen = () => {
   return (
@@ -15,14 +16,13 @@ const ContactUsScreen = () => {
     </View>
     <View style={styles.socialContainer}>
       <Text style={styles.socialTitle}>Contact us!</Text>
-        <SocialRow/>
-        <SocialRow/>
-        <SocialRow/>
-        <SocialRow/>
-        <SocialRow/>
+        <SocialRow title={"WhatsApp"} icon={<FontAwesome name="whatsapp" size={48} color="black" />}/>
+        <SocialRow title={"Twitter"} icon={<FontAwesome name="whatsapp" size={48} color="black" />}/>
+        <SocialRow title={"Instagram"} icon={<FontAwesome name="whatsapp" size={48} color="black" />}/>
+        <SocialRow title={"Snapchat"} icon={<FontAwesome name="whatsapp" size={48} color="black"/>}/>
+        <SocialRow title={"Tik Tok"} icon={<FontAwesome name="whatsapp" size={48} color="black" />}/>
       </View>
       </View>
-      //<View style={{styles.line}}/>
   )
 }
 
@@ -35,9 +35,10 @@ const styles = StyleSheet.create({
     backgroundColor:"#f5f5fa",
     borderRadius:'14',
     paddingHorizontal: '18',
-    paddingVertical: '20'
+    paddingVertical: '60'
   },
   socialTitle:{
+    paddingVertical: '20',
     fontSize: 46,
     fontWeight: 'bold'
   },

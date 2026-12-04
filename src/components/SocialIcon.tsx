@@ -1,17 +1,19 @@
 import { StyleSheet, Text, View } from 'react-native'
 import React from 'react'
+import FontAwesome from '@expo/vector-icons/FontAwesome';
 
-const SocialIcon = () => {
+const SocialIcon = ({icons}) => {
   return (
     <View style={{
-        height: '46',
-        width: '46',
-        borderRadius: '40',
+        
+        height: 48,
+        width: 48,
+        borderRadius: 40,
         justifyContent:'center',
         alignItems:'center',
         backgroundColor:"#fff"
-    }}>
-        
+    }}>    
+        <FontAwesome name="{icon}" size={48} color="lightblue" />
     </View>
   )
 }
