@@ -1,9 +1,14 @@
-import { StyleSheet, Text, View } from 'react-native'
+import { StyleSheet, Text, View, FlatList, ScrollView } from 'react-native'
 import React from 'react'
 import PageTabs from '../components/PageTabs';
+import HomePageCard from '../components/HomePageCard';
+import { dummyData } from "../data/data";
+
+
 
 const HomeScreen = () => {
   return (
+    <View >
     <View style={{
         paddingTop: '50',
         paddingHorizontal: '16',
@@ -25,6 +30,17 @@ const HomeScreen = () => {
       }}>Lorem Ipsum is dummy text!</Text>
 
       <PageTabs/>
+    </View>
+    <View>
+      <FlatList //this is all important!
+        data={dummyData}
+        keyExtractor={item => item.id}
+        renderItem={({item}) => <HomePageCard bgImage={item.image} title={item.title} time={item.date}/>}
+        showsVerticalScrollIndicator={false}
+        numColumns={2}
+        columnWrapperStyle={{marginBottom:16, marginLeft:10, marginRight: 9, justifyContent:"space-between"}}
+      />
+    </View>
     </View>
   )
 }

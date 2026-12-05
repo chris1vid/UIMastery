@@ -19,7 +19,7 @@ const PageTabs = () => {
             tabsArray.map((tabName) => {
                 return <TouchableOpacity
             style={[styles.tabButton, activeTab === tabName && {backgroundColor: CURRENT_BG}]}
-            onPress={() => setActiveTab(tabName)}
+            onPress={() => setActiveTab(tabName)} //This is all IMPORTANT!!!! make sure to memorize!
             >
                 <Text>{tabName}</Text>
             </TouchableOpacity>

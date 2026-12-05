@@ -3,12 +3,14 @@ import { StyleSheet, Text, View } from 'react-native';
 import IntroScreen from './src/screens/IntroScreen';
 import ContactUsScreen from './src/screens/ContactUsScreen';
 import HomeScreen from './src/screens/HomeScreen';
+import PayScreen from './src/screens/PayScreen';
 
 export default function App() {
   return (
     //<IntroScreen/>
     //<ContactUsScreen/>
-    <HomeScreen/>
+    //<HomeScreen/>
+    <PayScreen/>
   );
 }
 
