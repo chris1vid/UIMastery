@@ -11,7 +11,8 @@ const BankCardBox = () => {
             color: "#32343E",
             fontSize: s(16),
             fontWeight: "bold",
-            marginTop: vs(17)
+            marginTop: vs(17),
+            margin: s(10)
         }}>No master card added</Text>
 
         <Text style={{
@@ -39,6 +40,7 @@ const styles = StyleSheet.create({
         justifyContent: "center",
         alignItems: "center",
         paddingVertical: vs(35),
-        paddingHorizontal: s(30)
+        paddingHorizontal: s(30),
+        margin: s(30)
     }
 })

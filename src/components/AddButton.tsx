@@ -8,13 +8,14 @@ const AddButton = () => {
     <View style={{
         borderColor:"#F0F5FA",
         borderWidth: s(2),
-        backgroundColor: "#fff",
+        backgroundColor: "#e78354",
         borderRadius: s(10),
         paddingVertical: vs(22),
+        margin: s(20),
         justifyContent: "center",
         alignItems: "center"
     }}>
-        <Text><AntDesign name="plus" size={12} color="black" /> Add New</Text>
+        <Text style={{color: "white"}}><AntDesign name="plus" size={12} color="white" /> Add New</Text>
     </View>
   )
 }

@@ -15,10 +15,11 @@ const styles = StyleSheet.create({
 
     card: {
         width: 327,
-        height: vs(257),
+        height: vs(157),
         top: s(244),
         left: s(24),
-        borderRadius: s(10)
+        borderRadius: s(10),
+        margin: s(10)
         
     }
 })
