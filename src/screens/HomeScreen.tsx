@@ -1,14 +1,12 @@
-import { StyleSheet, Text, View, FlatList, ScrollView, useNavigation, Button} from 'react-native'
+import { StyleSheet, Text, View, FlatList, ScrollView, Button} from 'react-native'
 import React from 'react'
 import PageTabs from '../components/PageTabs';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import HomePageCard from '../components/HomePageCard';
 import { dummyData } from "../data/data";
-
+import ContactUsScreen from './screens/ContactUsScreen';
 
 const HomeScreen = () => {
-
-  const navigation = useNavigation()
-
   return (
     <View >
     <View style={{
@@ -17,7 +15,6 @@ const HomeScreen = () => {
         
     }}>
       <Button title="Contact us Screen"
-        onPress={() => navigation.navigate("ContactUsScreen")}
         />
       <Text style={{
         color: "#1d150f",
