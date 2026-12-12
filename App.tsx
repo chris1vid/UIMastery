@@ -9,8 +9,8 @@ export default function App() {
   return (
     //<IntroScreen/>
     //<ContactUsScreen/>
-    //<HomeScreen/>
-    <PayScreen/>
+    <HomeScreen/>
+    //<PayScreen/>
   );
 }
 
